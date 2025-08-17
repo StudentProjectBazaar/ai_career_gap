@@ -1,0 +1,92 @@
+[
+  {
+    "id": "q1",
+    "text": "I enjoy hands-on activities and building things.",
+    "options": {
+      "Agree": {"R": 2, "I": 0, "A": 0},
+      "Neutral": {"R": 1, "I": 0, "A": 0},
+      "Disagree": {"R": 0, "I": 0, "A": 0}
+    }
+  },
+  {
+    "id": "q2",
+    "text": "I like to solve complex problems and analyze data.",
+    "options": {
+      "Agree": {"R": 0, "I": 2, "A": 0},
+      "Neutral": {"R": 0, "I": 1, "A": 0},
+      "Disagree": {"R": 0, "I": 0, "A": 0}
+    }
+  },
+  {
+    "id": "q3",
+    "text": "I have a creative imagination and enjoy artistic activities.",
+    "options": {
+      "Agree": {"R": 0, "I": 0, "A": 2},
+      "Neutral": {"R": 0, "I": 0, "A": 1},
+      "Disagree": {"R": 0, "I": 0, "A": 0}
+    }
+  },
+  {
+    "id": "q4",
+    "text": "I prefer working with machines and technical equipment.",
+    "options": {
+      "Agree": {"R": 2, "I": 0, "A": 0},
+      "Neutral": {"R": 1, "I": 0, "A": 0},
+      "Disagree": {"R": 0, "I": 0, "A": 0}
+    }
+  },
+  {
+    "id": "q5",
+    "text": "I enjoy conducting research and experiments.",
+    "options": {
+      "Agree": {"R": 0, "I": 2, "A": 0},
+      "Neutral": {"R": 0, "I": 1, "A": 0},
+      "Disagree": {"R": 0, "I": 0, "A": 0}
+    }
+  },
+  {
+    "id": "q6",
+    "text": "I like to express myself through writing, music, or art.",
+    "options": {
+      "Agree": {"R": 0, "I": 0, "A": 2},
+      "Neutral": {"R": 0, "I": 0, "A": 1},
+      "Disagree": {"R": 0, "I": 0, "A": 0}
+    }
+  },
+  {
+    "id": "q7",
+    "text": "I enjoy working outdoors and with nature.",
+    "options": {
+      "Agree": {"R": 2, "I": 0, "A": 0},
+      "Neutral": {"R": 1, "I": 0, "A": 0},
+      "Disagree": {"R": 0, "I": 0, "A": 0}
+    }
+  },
+  {
+    "id": "q8",
+    "text": "I like to think abstractly and develop new theories.",
+    "options": {
+      "Agree": {"R": 0, "I": 2, "A": 0},
+      "Neutral": {"R": 0, "I": 1, "A": 0},
+      "Disagree": {"R": 0, "I": 0, "A": 0}
+    }
+  },
+  {
+    "id": "q9",
+    "text": "I enjoy designing and creating visual concepts.",
+    "options": {
+      "Agree": {"R": 0, "I": 0, "A": 2},
+      "Neutral": {"R": 0, "I": 0, "A": 1},
+      "Disagree": {"R": 0, "I": 0, "A": 0}
+    }
+  },
+  {
+    "id": "q10",
+    "text": "I prefer practical, concrete tasks over abstract thinking.",
+    "options": {
+      "Agree": {"R": 2, "I": 0, "A": 0},
+      "Neutral": {"R": 1, "I": 0, "A": 0},
+      "Disagree": {"R": 0, "I": 0, "A": 0}
+    }
+  }
+]
